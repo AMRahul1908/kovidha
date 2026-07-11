@@ -1,13 +1,13 @@
 import React from 'react';
-import p1 from '../assets/projects/1.jpeg';
-import p2 from '../assets/projects/2.jpeg';
-import p3 from '../assets/projects/3.jpeg';
-import p4 from '../assets/projects/4.jpeg';
-import p5 from '../assets/projects/5.jpeg';
-import p6 from '../assets/projects/6.jpeg';
-import p7 from '../assets/projects/7.jpeg';
-import p8 from '../assets/projects/8.jpeg';
-import p9 from '../assets/projects/9.jpeg';
+import p1 from '../assets/Projects/1.jpeg';
+import p2 from '../assets/Projects/2.jpeg';
+import p3 from '../assets/Projects/3.jpeg';
+import p4 from '../assets/Projects/4.jpeg';
+import p5 from '../assets/Projects/5.jpeg';
+import p6 from '../assets/Projects/6.jpeg';
+import p7 from '../assets/Projects/7.jpeg';
+import p8 from '../assets/Projects/8.jpeg';
+import p9 from '../assets/Projects/9.jpeg';
 
 const projectsList = [
   { id: 1, img: p1, title: 'Luxury Residence', desc: 'Premium Construction & Granite Finishing' },
